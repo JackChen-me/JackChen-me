@@ -6,7 +6,7 @@
 
 I help product teams turn agent ideas into practical capabilities inside existing products and workflows.
 
-[Discuss an Agent Project](mailto:jack@yuanasi.com?subject=Agent%20project%20inquiry) · [Open Multi-Agent](https://open-multi-agent.com) · [YuanASI](https://yuanasi.com) · [X](https://x.com/JackChen_x) · [小红书](https://www.xiaohongshu.com/user/profile/5a1bdc1e4eacab4aa39ea6d6)
+[Discuss an Agent Project](https://calendly.com/chenkaijie01/30min) · [Open Multi-Agent](https://open-multi-agent.com) · [YuanASI](https://yuanasi.com) · [X](https://x.com/JackChen_x) · [小红书](https://www.xiaohongshu.com/user/profile/5a1bdc1e4eacab4aa39ea6d6)
 
 </div>
 
@@ -39,7 +39,7 @@ Architecture support, private deployment, production hardening, custom integrati
 
 **Best fit:** teams with an existing product or workflow, a concrete business problem, and the ability to start with a focused pilot.
 
-[Start a conversation →](mailto:jack@yuanasi.com?subject=Agent%20project%20inquiry)
+[Start a conversation →](https://calendly.com/chenkaijie01/30min)
 
 ## Open Multi-Agent
 
@@ -67,7 +67,7 @@ Open Multi-Agent is being developed toward an open, model- and cloud-neutral age
 
 I welcome conversations with investors and strategic partners who share a long-term interest in sustainable open source, enterprise agent infrastructure, and model-neutral AI systems.
 
-[Investment or partnership conversation →](mailto:jack@yuanasi.com?subject=Open%20Multi-Agent%20investment%20or%20partnership)
+**Investment or partnership:** `jack@yuanasi.com`
 
 ## 中文合作
 
@@ -78,4 +78,4 @@ I welcome conversations with investors and strategic partners who share a long-t
 - **Open Multi-Agent 企业合作**：私有部署、生产加固、定制集成、生态与厂商合作
 - **投资与战略合作**：欢迎认同开放、模型中立 Agent 基础设施方向的投资人与合作伙伴交流
 
-商务联系：[jack@yuanasi.com](mailto:jack@yuanasi.com) · [X](https://x.com/JackChen_x) · [小红书](https://www.xiaohongshu.com/user/profile/5a1bdc1e4eacab4aa39ea6d6)
+商务联系：`jack@yuanasi.com` · [预约咨询](https://calendly.com/chenkaijie01/30min) · [X](https://x.com/JackChen_x) · [小红书](https://www.xiaohongshu.com/user/profile/5a1bdc1e4eacab4aa39ea6d6)
