@@ -6,10 +6,6 @@
 
 Founder of [YuanASI](https://yuanasi.com/en?utm_source=github&utm_medium=profile&utm_campaign=jack_chen) · Creator of [Open Multi-Agent](https://github.com/open-multi-agent/open-multi-agent)
 
-**[Discuss an agent project →](mailto:jack@yuanasi.com?subject=Agent%20project%20inquiry%20from%20GitHub)**
-
-Tell me the workflow, current constraints, and what success looks like. No formal brief required.
-
 </div>
 
 ## From workflow to production
