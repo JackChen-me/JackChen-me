@@ -21,7 +21,7 @@ I work with teams that already have a product or business workflow and want to t
 ## Why work with me
 
 - **Commercial product experience:** Former commercialization product manager at WPS Office, with more than RMB 40M in cumulative revenue impact.
-- **Open-source execution:** Creator and maintainer of [Open Multi-Agent](https://github.com/open-multi-agent/open-multi-agent), an open-source runtime for controlled, inspectable agent teams with public production use and an international contributor community.
+- **Open-source execution:**  Creator and maintainer of [Open Multi-Agent](https://github.com/open-multi-agent/open-multi-agent), an open-source runtime for controlled, inspectable agent teams with public production use and an international contributor community.
 - **End-to-end ownership:** product discovery, technical architecture, scoped implementation, launch, evaluation, and iteration.
 
 ## Contact
